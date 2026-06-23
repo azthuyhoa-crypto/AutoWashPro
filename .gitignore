@@ -1,0 +1,21 @@
+# NetBeans private settings
+nbproject/private/
+
+# Build output
+build/
+dist/
+target/
+*.class
+*.war
+*.ear
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
